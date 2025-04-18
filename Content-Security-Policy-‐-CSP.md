@@ -77,7 +77,7 @@ features in the Protector module.
 
 ## Documentation
 
-Protector's built-in **Help** documentation helps you by providing:
+Protector's built-in **Help** documentation ensures you have:
 
 1. A clear introduction to what CSP is and its benefits
 2. Detailed explanations of each configuration option
