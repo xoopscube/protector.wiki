@@ -74,3 +74,14 @@ The process works like this:
 
 This design keeps the implementation clean while ensuring that CSP settings are managed alongside other security  
 features in the Protector module.
+
+## Documentation
+
+Protector's built-in **Help** documentation helps you by providing:
+
+1. A clear introduction to what CSP is and its benefits
+2. Detailed explanations of each configuration option
+3. Examples and recommended values for each directive
+4. Implementation notes and best practices
+5. A link to more detailed resources
+
