@@ -34,6 +34,7 @@ due to the Same-Origin Policy, even though the proxy successfully retrieved the 
 In summary, this plugin extends the proxy's capabilities rather than duplicating them, making it  
 a valuable addition for sites that need to interact with external APIs while maintaining proper security controls.
 
+---
 
 ## Plugin Cors Settings
 
@@ -67,3 +68,40 @@ private $config = [
 
 So in summary, the plugin is designed to use Protector's configuration system 
 wich makes it fully configurable through the admin interface.
+
+---
+
+## CORS as a Policy for XOOPSCube Legacy
+
+CORS (Cross-Origin Resource Sharing) can be effectively used as a security policy for your XOOPSCube Legacy application.  
+The implementation through the Protector module provides a robust framework for controlling cross-origin access.
+
+## How CORS Benefits Your XOOPSCube Application
+
+1. **API Access Control**: If your XOOPSCube site provides APIs or services that need to be accessed by external applications  
+(like mobile apps or third-party websites), CORS allows you to precisely control which domains can access these resources.
+
+2. **Microservices Architecture**: If you're splitting functionality across multiple subdomains or services, CORS enables secure  
+communication between these components.
+
+3. **Widget Integration**: If you want to allow your content to be embedded in other websites (like widgets or iframes),  
+CORS policies can make this possible while maintaining security.
+
+4. **Third-Party Integration**: When integrating with external services like payment gateways, analytics, or social media platforms,  
+CORS helps manage these connections securely.
+
+## Using the CORS Plugin in Protector
+
+The CORS plugin implemented in Protector provides granular control through several key settings:
+
+- **Allowed Origins**: Control which domains can access your resources
+- **Allowed Methods**: Limit which HTTP methods (GET, POST, etc.) are permitted
+- **Allowed Headers**: Specify which headers can be included in requests
+- **Debug Mode**: Monitor CORS activity for troubleshooting
+
+These settings allow you to implement a principle of least privilege - only granting the specific access needed by legitimate applications  
+while blocking everything else.
+
+By using CORS through Protector, you add an important layer to your application's security posture that complements other security measures  
+like CSP (Content Security Policy) and traditional authentication mechanisms.
+
