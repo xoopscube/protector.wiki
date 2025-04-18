@@ -1,4 +1,4 @@
-# Content Security Policy (CSP)
+
 
 Content Security Policy (CSP) is an extremely valuable security feature that complement the existing security measures in the Protector module.
 
